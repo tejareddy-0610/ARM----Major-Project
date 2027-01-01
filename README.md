@@ -47,37 +47,8 @@ Built in Embedded C with Keil µVision, following the Vector India project speci
 ### Figure 1 · System architecture
 
 The architecture diagram from the project specification (section 7).
-
 <div align="center">
-<img src="Project_Images/01_System_Architecture.png" alt="Figure 1: system architecture with the dashboard node on top and the engine monitoring and accident detection nodes below, joined by a CAN bus" width="80%">
-</div>
-
-> The specification diagram includes a buzzer, which this build does not have yet (see [Future Scope](#future-scope)).
-
-### Figure 2 · Block diagram
-
-Where each node sits in the car and how the CAN bus ties them together.
-
-<div align="center">
-<img src="Project_Images/02_Block_Diagram_Car.svg" alt="Figure 2: top view of a car with Node 1 at the engine and fuel tank, Node 3 as the dashboard and Node 2 on the chassis, joined by a CAN bus with 120 ohm terminators" width="100%">
-</div>
-
-### Figure 3 · How it works (5-second animation)
-
-<div align="center">
-<img src="Project_Images/03_How_It_Works.svg" alt="Figure 3: animation of sensors feeding Node 1 and Node 2, the accident frame 0x080 winning the CAN bus over engine data 0x200, and the Node 3 dashboard showing ACCIDENT ALERT" width="100%">
-</div>
-
-1. **Sense:** Node 1 reads temperature and fuel, and Node 2 reads the accelerometer every 50 ms.
-2. **Send:** the accident frame `0x080` and an engine frame `0x200` start together. `0x080` has the lower ID, so it wins and `0x200` waits.
-3. **Alert:** Node 3 shows `ACCIDENT ALERT` and lights the accident LED on P0.24.
-
-### Redesigned architecture
-
-The same architecture redrawn for this build, with the LPC2129, MCP2551 and peripherals of each node.
-
-<div align="center">
-<img src="Project_Images/System_Architecture_Redesigned.png" alt="Each node has an LPC2129, an MCP2551 transceiver and its peripherals, joined by a 125 kbps CAN bus with 120 ohm terminators" width="100%">
+<img width="752" height="632" alt="Screenshot 2026-12-20 104920" src="https://github.com/user-attachments/assets/a23e41a9-b988-4858-9028-31e069ba5941" />
 </div>
 
 ### Traffic on the bus
