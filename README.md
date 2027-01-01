@@ -33,7 +33,6 @@ Built in Embedded C with Keil µVision, following the Vector India project speci
 - [CAN Messages](#can-messages)
 - [Data Flow](#data-flow)
 - [Dashboard LEDs](#dashboard-leds)
-- [Output Demo](#output-demo)
 - [Project Structure](#project-structure)
 - [How to Run](#how-to-run)
 - [Test Cases](#test-cases)
@@ -198,42 +197,6 @@ LCD line 2 shows one message. The conditions are checked from the top and the fi
 | P1.29 | Node 1 or Node 2 offline |
 | P1.30 | Node 1 and Node 2 offline |
 
-<div align="center">
-<img src="Project_Images/LED_Information.png" alt="Panel showing what each dashboard LED means" width="100%">
-</div>
-
-## Output Demo
-
-### Demo video
-
-<div align="center">
-<a href="demo/CAN_Guard_Demo.mp4">
-<img src="Project_Images/Demo_Video_Thumbnail.png" alt="Thumbnail of the demo video showing the car block diagram" width="80%">
-</a>
-</div>
-
-The 75-second video walks through the car diagram, the architecture, bus traffic, an accident sequence, CAN arbitration, node supervision and all nine dashboard states. It is made from the animated diagrams in `assets/`. Open [`demo/CAN_Guard_Demo.mp4`](demo/CAN_Guard_Demo.mp4) from GitHub to play it.
-
-### Output screens
-Node 3 output for every state, drawn as a simulation of the 20×4 LCD with the LED involved.
-
-| | | |
-|:-:|:-:|:-:|
-| <img src="Project_Images/Normal_Operation.png" width="300" alt="Normal operation"><br>**Normal** | <img src="Project_Images/Low_Fuel.png" width="300" alt="Low fuel"><br>**Low fuel** | <img src="Project_Images/Engine_OverHeat.png" width="300" alt="Engine overheat"><br>**Engine overheat** |
-| <img src="Project_Images/Hot_Low_Fuel.png" width="300" alt="Overheat and low fuel"><br>**Overheat + low fuel** | <img src="Project_Images/Movement_Warning.png" width="300" alt="Movement warning"><br>**Movement warning** | <img src="Project_Images/Accident_Warning.png" width="300" alt="Accident alert"><br>**Accident alert** |
-| <img src="Project_Images/Node1.png" width="300" alt="Node 1 offline"><br>**Node 1 offline** | <img src="Project_Images/Node2.png" width="300" alt="Node 2 offline"><br>**Node 2 offline** | <img src="Project_Images/Node1_2.png" width="300" alt="Nodes 1 and 2 offline"><br>**Nodes 1 and 2 offline** |
-
-### LED animation
-One animation that cycles through every output of the dashboard.
-
-<div align="center">
-<img src="Project_Images/LED_Animation.gif" alt="Looping animation of all nine dashboard states with LCD text and LED patterns" width="100%">
-</div>
-
-<!--
-If an animated SVG does not show on your screen, use the PNG with the same name in assets/png/ (for example 02_Block_Diagram_Car.png and 03_How_It_Works.png).
-BENCH PHOTOS: add photos of your real boards to Project_Images/bench/ and show them here.
--->
 
 ## Project Structure
 
